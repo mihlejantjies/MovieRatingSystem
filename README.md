@@ -1,11 +1,9 @@
 # MovieRatingSystem
 
-# Movie Rating System (SQL Server, intermediate)
-
 A practice database for rating movies. It is built to teach intermediate T-SQL: weighted ratings, window functions, self-joins, a trigger and stored procedures.
 
 **File:** `MovieRatings.sql`
-**Database created:** `MovieDB`
+**Database created:** `MovieRating`
 **Dialect:** Microsoft SQL Server (T-SQL). It uses `STRING_AGG`, so you need SQL Server 2017 or newer, or Azure SQL.
 
 > The film titles and directors are real. The viewers and their ratings are made up.
